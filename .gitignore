@@ -1,0 +1,15 @@
+/day[0-9]*
+!*.cpp
+!*.h
+!*.hpp
+!*.txt
+*.out
+*.exe
+*.o
+*.obj
+*.dSYM/
+build/
+
+.cache/
+
+.DS_Store
