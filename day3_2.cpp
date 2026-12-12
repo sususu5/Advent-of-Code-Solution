@@ -7,7 +7,7 @@ using ll = long long;
 using pii = pair<int, int>;
 
 int main() {
-    ifstream ifs("day3.txt");
+    ifstream ifs("inputs/day3.txt");
     string line;
     vector<string> grid;
     vector<pii> items;

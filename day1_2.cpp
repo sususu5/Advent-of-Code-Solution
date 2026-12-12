@@ -8,7 +8,7 @@ using ll = long long;
 
 int main() {
     unordered_map<string, int> cnt;
-    ifstream ifs("day1.txt");
+    ifstream ifs("inputs/day1.txt");
     string id;
     while (getline(ifs, id)) {
         cnt[id]++;

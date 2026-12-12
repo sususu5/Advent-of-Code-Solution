@@ -15,7 +15,7 @@ int main() {
     unordered_map<string, pii> froms;
     unordered_map<string, pair<string, string>> betweens;
 
-    ifstream ifs("day7.txt");
+    ifstream ifs("inputs/day7.txt");
     string line;
     while (getline(ifs, line)) {
         istringstream iss(line);

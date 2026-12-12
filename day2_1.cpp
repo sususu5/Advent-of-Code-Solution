@@ -6,7 +6,7 @@ using namespace std;
 using ll = long long;
 
 int main() {
-    ifstream ifs("day2.txt");
+    ifstream ifs("inputs/day2.txt");
     string input;
     ifs >> input;
 

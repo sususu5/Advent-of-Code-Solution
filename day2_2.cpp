@@ -9,7 +9,7 @@ using ll = long long;
 int main() {
     std::vector<char> chs = {'r', 'o', 'y', 'g', 'b', 'v'};
 
-    ifstream ifs("day2.txt");
+    ifstream ifs("inputs/day2.txt");
     string input;
     ifs >> input;
     std::unordered_map<char, int> cnt;

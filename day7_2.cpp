@@ -34,7 +34,7 @@ int main() {
     vector<BetweenRule> between_rules;
     unordered_map<string, vector<int>> between_adj;
 
-    ifstream ifs("day7.txt");
+    ifstream ifs("inputs/day7.txt");
     string line;
     while (getline(ifs, line)) {
         istringstream iss(line);

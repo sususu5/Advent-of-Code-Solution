@@ -7,7 +7,7 @@ using namespace std;
 using ll = long long;
 
 int main() {
-    ifstream ifs("day5.txt");
+    ifstream ifs("inputs/day5.txt");
     std::string input;
     std::vector<std::string> ops;
     while (ifs >> input) {

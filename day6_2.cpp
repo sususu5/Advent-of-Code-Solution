@@ -9,7 +9,7 @@ using pii = pair<int, int>;
 
 int main() {
     unordered_map<int, vector<int>> adj;
-    ifstream ifs("day6.txt");
+    ifstream ifs("inputs/day6.txt");
     string line;
     while (ifs >> line) {
         auto start = line.find('-');

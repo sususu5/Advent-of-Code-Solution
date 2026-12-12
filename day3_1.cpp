@@ -7,7 +7,7 @@ using ll = long long;
 
 int main() {
     vector<string> grid;
-    ifstream ifs("day3.txt");
+    ifstream ifs("inputs/day3.txt");
     string line;
     while (ifs >> line) {
         grid.emplace_back(line);

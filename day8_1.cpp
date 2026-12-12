@@ -7,7 +7,7 @@
 using namespace std;
 
 int main() {
-    ifstream ifs("day8.txt");
+    ifstream ifs("inputs/day8.txt");
     string line, seed;
     int start, length;
     for (int i = 0; i < 3; ++i) {

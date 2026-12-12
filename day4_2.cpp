@@ -4,7 +4,7 @@ using namespace std;
 using ll = long long;
 
 int main() {
-    ifstream ifs("day4.txt");
+    ifstream ifs("inputs/day4.txt");
     string line, input;
     while (ifs >> line) {
         input += line;

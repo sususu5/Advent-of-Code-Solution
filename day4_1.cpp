@@ -6,7 +6,7 @@ using ll = long long;
 
 int main() {
     ll res = 0;
-    ifstream ifs("day4.txt");
+    ifstream ifs("inputs/day4.txt");
     string line;
     while (ifs >> line) {
         unordered_map<char, int> cnt;
