@@ -72,7 +72,7 @@ int main() {
     ll res = 0;
     for (int i = 0; i < m; ++i) {
         for (int j = 0; j < n; ++j) {
-            if (!ms.contains(grid[i][j])) continue;;
+            if (!ms.contains(grid[i][j])) continue;
             ll factor = 1LL + i + j * 1000LL;
             res += ms[grid[i][j]] * factor;
         }
