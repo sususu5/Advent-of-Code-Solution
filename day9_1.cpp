@@ -1,4 +1,5 @@
 #include <iostream>
+#include <fstream>
 #include <string>
 #include <vector>
 #include <unordered_map>
@@ -23,9 +24,10 @@ int main() {
     };
     int bitOf[4] = {1, 3, 2, 0};
 
+    ifstream ifs("inputs/day9.txt");
     vector<string> grid;
     string row;
-    while (cin >> row) {
+    while (ifs >> row) {
         grid.emplace_back(row);
     }
     int m = grid.size(), n = grid[0].size();

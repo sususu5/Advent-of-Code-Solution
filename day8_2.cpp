@@ -1,6 +1,9 @@
 #include <cmath>
+#include <fstream>
 #include <iostream>
+#include <sstream>
 #include <string>
+#include <vector>
 using namespace std;
 
 using ll = long long;
@@ -20,9 +23,23 @@ char get_char(const string& seed, ll p) {
 }
 
 int main() {
-    string seed = "smqnhbjc";
-    ll start = 1531 + 100000000000000LL;
-    int len = 16;
+    ifstream ifs("inputs/day8.txt");
+    string line, seed;
+    ll start = 0;
+    int len = 0;
+    for (int i = 0; i < 3; ++i) {
+        getline(ifs, line);
+        istringstream iss(line);
+        vector<string> words;
+        string word;
+        while (iss >> word) {
+            words.emplace_back(std::move(word));
+        }
+
+        if (i == 0) seed = words[1];
+        else if (i == 1) start = stoll(words[2]) + 100000000000000LL;
+        else if (i == 2) len = stoi(words[2]);
+    }
 
     string ans;
     for (int i = 0; i < len; ++i) {
